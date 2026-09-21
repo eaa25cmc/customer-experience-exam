@@ -1,6 +1,6 @@
 {
-  "name": "customer-experience-exam",
-  "base": "/customer-experience-exam/",
+  "name": "little looms",
+  "base": "/little-looms-customer-experience/",
   "private": true,
   "version": "1.0.0",
   "type": "module",
